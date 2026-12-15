@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-14-20242e?style=for-the-badge" alt="14 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-15-20242e?style=for-the-badge" alt="15 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -26,6 +26,7 @@ and why the path that worked did.
 | [One Piece](one-piece.md) | Medium | FTP dotfiles, multi-stage encoding, steghide, SUID Python, append-only privesc |
 | [HA: Joker](ha-joker.md) | Medium | Joomla, HTTP Basic Auth brute force, zip/bcrypt cracking, template RCE, lxd group privesc |
 | [Whiterose](whiterose.md) | Medium | Vhost fuzzing, IDOR, EJS SSTI (CVE-2022-29078), sudoedit EDITOR injection (CVE-2023-22809) |
+| [CyberCrafted](cybercrafted.md) | Medium | Vhost fuzzing, SQLi, admin-panel RCE, SSH key cracking, Minecraft plugin creds, sudo screen privesc |
 
 ## Reading the commands
 
