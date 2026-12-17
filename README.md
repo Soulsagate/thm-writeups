@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-17-20242e?style=for-the-badge" alt="17 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-18-20242e?style=for-the-badge" alt="18 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -29,6 +29,7 @@ and why the path that worked did.
 | [CyberCrafted](cybercrafted.md) | Medium | Vhost fuzzing, SQLi, admin-panel RCE, SSH key cracking, Minecraft plugin creds, sudo screen privesc |
 | [CTF Collection Vol.2](ctf-collection-vol2.md) | Easy | Web recon: headers, cookies, user-agent, referer, hidden params, encodings, fake JS, SQLi (20 flags) |
 | [Templates](templates.md) | Easy | Pug/Jade SSTI → Node.js RCE via render_template of user input |
+| [Azure: Hoppity Hop](azure-hoppity-hop.md) | Hard | Cloud: managed-identity abuse, IMDS token, RBAC (VM Contributor) → VMAccess password reset → lateral move |
 
 ## Reading the commands
 
