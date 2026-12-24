@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-19-20242e?style=for-the-badge" alt="19 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-20-20242e?style=for-the-badge" alt="20 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -31,6 +31,7 @@ and why the path that worked did.
 | [Templates](templates.md) | Easy | Pug/Jade SSTI → Node.js RCE via render_template of user input |
 | [Azure: Hoppity Hop](azure-hoppity-hop.md) | Hard | Cloud: managed-identity abuse, IMDS token, RBAC (VM Contributor) → VMAccess password reset → lateral move |
 | [Juicy](juicy.md) | Medium | LLM prompt injection, system prompt leakage, hallucination triage, improper output handling → XSS pivot to localhost-only panel |
+| [Flip](flip.md) | Easy | Crypto: AES-CBC bit flipping, ciphertext malleability, block alignment |
 
 ## Reading the commands
 
