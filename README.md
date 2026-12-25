@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-24-20242e?style=for-the-badge" alt="24 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-25-20242e?style=for-the-badge" alt="25 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -34,6 +34,7 @@ and why the path that worked did.
 | [Flip](flip.md) | Easy | Crypto: AES-CBC bit flipping, ciphertext malleability, block alignment |
 | [Borderlands](borderlands.md) | Medium | Exposed .git, APK Vigenère key, SQLi INTO OUTFILE RCE, vsftpd 2.3.4 backdoor pivot, BGP route hijack, traffic sniffing + TCP stream reassembly |
 | [Capture!](capture.md) | Easy | Custom captcha rate-limiter bypass, stateless captcha chaining, username enumeration oracle, credential brute force |
+| [Cyborg](cyborg.md) | Easy | Web-root directory listing, Squid apr1 hash cracking, Borg backup extraction, sudo script `-c` command injection |
 | [Capture Returns](capture-returns.md) | Easy | Image captcha defeat (template-matching OCR, md5 shape lookup), 3-in-a-row streak automation, rate-limit cycle analysis, combo brute force |
 | [Event Horizon](event-horizon.md) | Hard | SMTP email forensics, Covenant C2, RSA key recovery by factoring the modulus from a memory dump, AES-then-RSA session-key unwrap, mimikatz NTLM, screenshot exfil |
 
