@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-27-20242e?style=for-the-badge" alt="27 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-28-20242e?style=for-the-badge" alt="28 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -34,6 +34,7 @@ and why the path that worked did.
 | [Flip](flip.md) | Easy | Crypto: AES-CBC bit flipping, ciphertext malleability, block alignment |
 | [Borderlands](borderlands.md) | Medium | Exposed .git, APK Vigenère key, SQLi INTO OUTFILE RCE, vsftpd 2.3.4 backdoor pivot, BGP route hijack, traffic sniffing + TCP stream reassembly |
 | [Capture!](capture.md) | Easy | Custom captcha rate-limiter bypass, stateless captcha chaining, username enumeration oracle, credential brute force |
+| [Cryptosystem](cryptosystem.md) | Easy | RSA with adjacent primes, Fermat factorization, private-key recovery |
 | [Cipher's Secret Message](ciphers-secret-message.md) | Easy | Position-based Caesar cipher (running shift), reversing a known encryption script |
 | [Dig Dug](dig-dug.md) | Easy | DNS enumeration with dig, direct authoritative queries, TXT record data leak |
 | [Cyborg](cyborg.md) | Easy | Web-root directory listing, Squid apr1 hash cracking, Borg backup extraction, sudo script `-c` command injection |
