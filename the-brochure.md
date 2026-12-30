@@ -29,9 +29,13 @@ The poster spells out the trail:
 - **"MON JUL 27"** is a date to keep in mind.
 - **"Some stays leave a signal."**
 
-## Step 3 — Find the account
+## Step 3 — Pivot from the resort to its concierge
 
-Searching Instagram for the concierge turns up **`@veratheconcierge`**, an obviously fictional, room-made account with the hooded avatar. It has three posts titled **Part 1**, **Part 2** and **Part 3**, and each one shows a chunk of text:
+Searching Instagram for the brand turns up the resort's official account, **`@thebytelotusresort`** ("The Byte Lotus Resort"). The account itself isn't the answer, but its **following list** is. One of the accounts the resort follows is **`@veratheconcierge`**, the VERA from the poster, with the room's hooded avatar.
+
+Brand → official account → who it follows → staff member is a standard OSINT move. Organisations often follow their own employees, and those personal accounts are usually far less careful than the official one.
+
+`@veratheconcierge` has three posts titled **Part 1**, **Part 2** and **Part 3**, and each one shows a chunk of text:
 
 ```
 Part 1: VEhNe1YzckBzX2FD
@@ -61,8 +65,9 @@ THM{V3r@s_aCC0unt_h4s_b33n_f0und!}
 
 1. **Rule out the file before you pivot.** It takes a minute to check metadata, chunks, LSBs and alpha, and it tells you whether the clue is inside the file or out in the world.
 2. **Marketing copy is reconnaissance material.** Staff names, platform mentions and dates on a public brochure are exactly what OSINT investigators collect.
-3. **Look for split secrets.** A series of posts named "Part 1/2/3" usually means one value split up, and base64 padding (`=`) marks the last piece.
-4. **Verify you've found the challenge's account, not a real person.** Handles that look similar to a character in the story can belong to real, unrelated people. CTF accounts are new, have few followers, and clearly tie back to the scenario. Leave real people's profiles alone.
+3. **Follow the follows.** An organisation's following list maps out its people. The careful official account led straight to a much less careful staff account.
+4. **Look for split secrets.** A series of posts named "Part 1/2/3" usually means one value split up, and base64 padding (`=`) marks the last piece.
+5. **Verify you've found the challenge's account, not a real person.** Handles that look similar to a character in the story can belong to real, unrelated people. CTF accounts are new, have few followers, and clearly tie back to the scenario. Leave real people's profiles alone.
 
 ---
 
