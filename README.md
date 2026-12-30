@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-29-20242e?style=for-the-badge" alt="29 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-30-20242e?style=for-the-badge" alt="30 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -41,6 +41,7 @@ and why the path that worked did.
 | [Cyborg](cyborg.md) | Easy | Web-root directory listing, Squid apr1 hash cracking, Borg backup extraction, sudo script `-c` command injection |
 | [Capture Returns](capture-returns.md) | Easy | Image captcha defeat (template-matching OCR, md5 shape lookup), 3-in-a-row streak automation, rate-limit cycle analysis, combo brute force |
 | [Event Horizon](event-horizon.md) | Hard | SMTP email forensics, Covenant C2, RSA key recovery by factoring the modulus from a memory dump, AES-then-RSA session-key unwrap, mimikatz NTLM, screenshot exfil |
+| [Adventure Time](adventure-time.md) | Hard | TLS cert vhost, Morse + AES-CBC web puzzles, magic-word service, Vigenère helper binary, Spoon esolang, steghide/stegseek + zip, partial-password brute force, SUID Exim 4.90 (CVE-2019-10149) |
 
 ## Reading the commands
 
