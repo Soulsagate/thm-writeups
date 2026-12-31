@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-37-20242e?style=for-the-badge" alt="37 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-38-20242e?style=for-the-badge" alt="38 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -49,6 +49,7 @@ and why the path that worked did.
 | [SQ2: Box Office](sq2-box-office.md) | Easy | Hidden MP4 free atom, ELF header splice turns the video into a binary, sandboxed run, Sokoban puzzle solved with a push-based BFS |
 | [SQ3: Doctors Orders](sq3-doctors-orders.md) | Medium | Cross-site OSINT, targeted wordlist from public posts, leaked DICOM config, Orthanc C-STORE with InstitutionName command injection, tar wildcard injection to root |
 | [SQ4: TBL-JUMP-01](sq4-tbl-jump-01.md) | Medium | Crash-dump env block licence recovery, service-DLL reversing with cdb/symbols, missing debug-extension DLL, leaked SYSTEM process handle reparented to root |
+| [SQ5: Silent Night](sq5-silent-night.md) | Hard | Volatility triage, DLL sideloading (version.dll), repeating-XOR token from embedded blob + env var, Fermat factorization of a close-prime RSA-1024 cert, static-RSA TLS decryption with EMS, app-layer RC4 unseal |
 
 ## Reading the commands
 
