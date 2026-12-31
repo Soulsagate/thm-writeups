@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-32-20242e?style=for-the-badge" alt="32 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-33-20242e?style=for-the-badge" alt="33 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -44,6 +44,7 @@ and why the path that worked did.
 | [Adventure Time](adventure-time.md) | Hard | TLS cert vhost, Morse + AES-CBC web puzzles, magic-word service, Vigenère helper binary, Spoon esolang, steghide/stegseek + zip, partial-password brute force, SUID Exim 4.90 (CVE-2019-10149) |
 | [Evil-GPT](evil-gpt.md) | Easy | AI command executor over netcat, natural-language to shell as root, self-approved confirmation prompt |
 | [Clocky](clocky.md) | Medium | robots.txt extension hints, leaked Flask source, time-based SHA-1 reset token prediction, SSRF blocklist bypass with hex IP, password reuse to SSH, .env DB creds, MySQL caching_sha2 hash crack (hashcat 7401) to root |
+| [Expose](expose.md) | Easy | Decoy admin panel, raft-large content discovery, SQLi with sqlmap, LFI via GET parameter, client-side upload filter bypass, world-readable SSH creds, SUID find to root |
 
 ## Reading the commands
 
