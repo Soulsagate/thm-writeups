@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-36-20242e?style=for-the-badge" alt="36 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-37-20242e?style=for-the-badge" alt="37 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -48,6 +48,7 @@ and why the path that worked did.
 | [SQ1: The Unwinnable Game](sq1-the-unwinnable-game.md) | Easy | Client-side HMAC score forgery, command injection in a recovery form, deterministic password from a key-gen script, root runner executing a user-owned task folder |
 | [SQ2: Box Office](sq2-box-office.md) | Easy | Hidden MP4 free atom, ELF header splice turns the video into a binary, sandboxed run, Sokoban puzzle solved with a push-based BFS |
 | [SQ3: Doctors Orders](sq3-doctors-orders.md) | Medium | Cross-site OSINT, targeted wordlist from public posts, leaked DICOM config, Orthanc C-STORE with InstitutionName command injection, tar wildcard injection to root |
+| [SQ4: TBL-JUMP-01](sq4-tbl-jump-01.md) | Medium | Crash-dump env block licence recovery, service-DLL reversing with cdb/symbols, missing debug-extension DLL, leaked SYSTEM process handle reparented to root |
 
 ## Reading the commands
 
