@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-41-20242e?style=for-the-badge" alt="39 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-42-20242e?style=for-the-badge" alt="39 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -53,6 +53,7 @@ and why the path that worked did.
 | [Token City (2026: An AI Odyssey)](token-city.md) | Medium | AI-security CTF, 7 flags: ML feature-store namespace collision, Electron ransomware + DNS-TXT key forensics, SSRF into an Ollama backplane, agentic HMAC trust bypass, data-poisoning/IDOR/model-extraction nav chain, LLM self-destruct jailbreak, MCP tool poisoning + path-traversal file read |
 | [The Last Trial](the-last-trial.md) | Medium | macOS APFS disk-image DFIR: apfs-fuse mount (nested root/), Safari Downloads.plist + QuarantineEventsV2 provenance, InstallHistory/receipts install timeline, TCC.db access-table ordering for first permission, LaunchAgent persistence, C2 recovered from the exfil stager |
 | [Operation Reroute](operation-reroute.md) | Medium | BGP hijacking + DNS interception: FRR/vtysh router implant, more-specific /32 prefix hijack past an outbound prefix-list, re-point next-hop to attacker box, bind the hijacked IP and decode the victim's DNS query (base64 subdomain exfil) |
+| [White Rabbit](white-rabbit.md) | Medium | Matrix-themed LLM jailbreak: Agent Smith guarding records + a phone tool, targeted-query bypass of an enumeration guardrail, tool-output flag leakage, secret hidden in a classified record's address field |
 
 ## Reading the commands
 
