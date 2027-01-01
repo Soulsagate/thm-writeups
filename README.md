@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://tryhackme.com/p/S0uls"><img src="https://img.shields.io/badge/TryHackMe-S0uls-c8a24a?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=20242e" alt="TryHackMe profile" /></a>
-  <img src="https://img.shields.io/badge/Writeups-38-20242e?style=for-the-badge" alt="38 writeups" />
+  <img src="https://img.shields.io/badge/Writeups-39-20242e?style=for-the-badge" alt="39 writeups" />
 </p>
 
 Step-by-step writeups for TryHackMe rooms and CTF challenges: what I tried, what was a dead end,
@@ -50,6 +50,7 @@ and why the path that worked did.
 | [SQ3: Doctors Orders](sq3-doctors-orders.md) | Medium | Cross-site OSINT, targeted wordlist from public posts, leaked DICOM config, Orthanc C-STORE with InstitutionName command injection, tar wildcard injection to root |
 | [SQ4: TBL-JUMP-01](sq4-tbl-jump-01.md) | Medium | Crash-dump env block licence recovery, service-DLL reversing with cdb/symbols, missing debug-extension DLL, leaked SYSTEM process handle reparented to root |
 | [SQ5: Silent Night](sq5-silent-night.md) | Hard | Volatility triage, DLL sideloading (version.dll), repeating-XOR token from embedded blob + env var, Fermat factorization of a close-prime RSA-1024 cert, static-RSA TLS decryption with EMS, app-layer RC4 unseal |
+| [Token City (2026: An AI Odyssey)](token-city.md) | Medium | AI-security CTF, 7 flags: ML feature-store namespace collision, Electron ransomware + DNS-TXT key forensics, SSRF into an Ollama backplane, agentic HMAC trust bypass, data-poisoning/IDOR/model-extraction nav chain, LLM self-destruct jailbreak, MCP tool poisoning + path-traversal file read |
 
 ## Reading the commands
 
